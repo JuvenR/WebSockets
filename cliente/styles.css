@@ -1,0 +1,247 @@
+/* =======================
+   GENERAL
+========================== */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1e1f22;
+  color: #fff;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =======================
+   LOGIN
+========================== */
+
+.login {
+  background: #2b2d31;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 0px 12px #0005;
+  width: 300px;
+}
+
+.login input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.login button {
+  padding: 10px 20px;
+  background: #5865f2;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login button:hover {
+  background: #4752c4;
+}
+
+/* =======================
+   CHAT LAYOUT
+========================== */
+
+.chat {
+  display: flex;
+  width: 90%;
+  height: 90%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #2b2d31;
+}
+
+/* =======================
+   SIDEBAR
+========================== */
+
+.sidebar {
+  width: 25%;
+  background: #232428;
+  padding: 15px;
+  border-right: 1px solid #0005;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.sidebar ul {
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 8px;
+  margin: 6px 0;
+  background: #393a40;
+  border-radius: 6px;
+}
+
+/* =======================
+   CHAT AREA
+========================== */
+
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+/* =======================
+   MESSAGE BUBBLE
+========================== */
+
+.message {
+  background: #404249;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  position: relative;
+  transition: 0.1s ease;
+}
+
+.message:hover {
+  background: #4a4c54;
+}
+
+.message .user {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.message .text {
+  font-size: 15px;
+}
+
+.reactions {
+  margin-top: 5px;
+}
+
+.reactions span {
+  margin-right: 5px;
+  font-size: 18px;
+}
+
+/* =======================
+   REACTION BUTTON (+)
+========================== */
+
+.reaction-btn {
+  cursor: pointer;
+  padding: 4px 8px;
+  background: #3a3b3f;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #ddd;
+  margin-top: 5px;
+  display: inline-block;
+  font-size: 14px;
+  transition: 0.15s ease;
+}
+
+.reaction-btn:hover {
+  background: #505157;
+  transform: scale(1.05);
+}
+
+/* =======================
+   EMOJI POPUP
+========================== */
+
+.emoji-modal {
+  position: absolute;
+  background: #2f3136;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0px 0px 10px #0005;
+  z-index: 999;
+}
+
+.emoji-modal.hidden {
+  display: none;
+}
+
+.emoji-modal .emoji {
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.emoji-modal .emoji:hover {
+  transform: scale(1.3);
+}
+
+/* =======================
+   INPUT AREA
+========================== */
+
+.input-area {
+  display: flex;
+  padding: 15px;
+  background: #1e1f22;
+  border-top: 1px solid #0005;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+.input-area button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #5865f2;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.input-area button:hover {
+  background: #4752c4;
+}
+
+/* =======================
+   TYPING INDICATOR
+========================== */
+
+.typing {
+  margin: 0 20px;
+  color: #bbb;
+  height: 20px;
+  font-size: 14px;
+  font-style: italic;
+}

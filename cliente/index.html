@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat WebSockets</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- LOGIN -->
+    <div class="login" id="login-box">
+      <h2>Entrar al Chat</h2>
+      <input id="username" placeholder="Tu nombre..." />
+      <button id="save">Entrar</button>
+    </div>
+
+    <!-- CHAT -->
+    <div class="chat hidden" id="chat-box">
+      <div class="sidebar">
+        <h3>Usuarios</h3>
+        <ul id="online"></ul>
+      </div>
+
+      <div class="chat-area">
+        <div id="messages" class="messages"></div>
+
+        <p id="typing" class="typing"></p>
+
+        <div class="input-area">
+          <input
+            id="msg"
+            placeholder="Escribe un mensaje..."
+            autocomplete="off"
+          />
+          <button id="send">Enviar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP DE EMOJIS -->
+  <div id="emoji-modal" class="emoji-modal hidden">
+    <span class="emoji">🔥</span>
+    <span class="emoji">😂</span>
+    <span class="emoji">👍</span>
+    <span class="emoji">❤️</span>
+    <span class="emoji">🤯</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
